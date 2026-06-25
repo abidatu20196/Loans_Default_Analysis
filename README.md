@@ -1,11 +1,14 @@
 
 Objectives 
+
 The main goal of this analysis was to understand an African (Kenya) Fintech Company’s lending 
 performance and iden fy where the risks are hiding.  
+
  Find out the overall default rate 
  Discover which types of loans and customers are more likely to default 
  Provide clear recommenda ons to reduce future losses 
  Create a simple dashboard that can be used regularly 
+
 Key Insights 
 A er analyzing 68,654 loans, here’s what was found: 
  The overall default rate is low at 1.83%. This means most customers are repaying their 
